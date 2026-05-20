@@ -7,3 +7,5 @@ libavutil-dev
 libswresample-dev
 libswscale-dev
 pkg-config
+zlib1g-dev
+libjpeg-dev
