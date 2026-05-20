@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+test_foto.jpeg
+test_output.jpeg
+test_keypoints.py
+1.jpeg
+.streamlit/secrets.toml
+*.log
